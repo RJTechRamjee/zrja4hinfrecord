@@ -1,0 +1,29 @@
+{
+  "generationParameters": {
+    "generationDate": "Sat Jan 03 2026 22:11:00 GMT+0000 (Coordinated Universal Time)",
+    "generatorPlatform": "SAP Business Application Studio",
+    "serviceType": "SAP System (ABAP On-Premise)",
+    "metadataFilename": "",
+    "serviceUrl": "http://rjtechsphere.com:50001/sap/opu/odata4/iwbep/all/srvd/sap/zrj_ui_inforecord/0001/",
+    "appName": "zrja4hinfrecord",
+    "appTitle": "Manage Inforecords",
+    "appDescription": "An SAP Fiori application to manage Inforecords.",
+    "appNamespace": "",
+    "ui5Theme": "sap_horizon",
+    "ui5Version": "1.120.14",
+    "enableCodeAssist": false,
+    "enableEslint": false,
+    "enableTypeScript": false,
+    "showMockDataInfo": true,
+    "generatorVersion": "1.20.0",
+    "template": "List Report Page V4",
+    "generatorName": "SAP Fiori Application Generator",
+    "entityRelatedConfig": [
+      {
+        "type": "Main Entity",
+        "value": "InfoRecord"
+      }
+    ],
+    "launchText": "To launch the generated application, run the following from the generated application root folder:\n\n```\n    npm start\n```"
+  }
+}
